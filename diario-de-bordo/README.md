@@ -16,10 +16,9 @@ Semana da Tecnologia – Fatec Indaiatuba
 A Semana da Tecnologia da Fatec Indaiatuba reuniu alunos, professores, representantes da Prefeitura e empresas parceiras em torno do tema “Inovação, tecnologia e soluções para uma cidade inteligente”.
 Durante o evento, a Prefeitura apresentou três desafios reais aos estudantes, que desenvolveram e apresentaram soluções voltadas à melhoria da cidade, aplicando na prática os conhecimentos adquiridos em sala de aula.
 
-<img width="1600" height="1200" alt="WhatsApp Image 2026-12-01 at 11 20 09 (1)" src="https://github.com/user-attachments/assets/ca1ece17-81c4-489c-a634-3c6e482c7333" />
 <img width="720" height="1280" alt="WhatsApp Image 2026-12-01 at 11 20 09" src="https://github.com/user-attachments/assets/9c490853-86b0-45b1-840f-ab81af352bab" />
 
-![Uploading WhatsApp Image 2026-12-01 at 11.20.09 (1).jpeg…]()
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-01 at 11 20 09 (1)" src="https://github.com/user-attachments/assets/ca1ece17-81c4-489c-a634-3c6e482c7333" />
 
 Apresentação de trabalho na FATEC
 Em equipe, apresentei um trabalho prático de programação: o desenvolvimento de uma maquininha de cartão, com toda a lógica implementada em código Python.
