@@ -28,6 +28,8 @@ Semana de desenvolvimento de projetos e apresentações.
 FOTO FINAL 1 semestre.
 <img width="1600" height="1200" alt="WhatsApp Image 2026-11-26 at 11 21 11" src="https://github.com/user-attachments/assets/223e1ede-eac4-40a8-85a2-0c8c4df0a9dd" />
 
+<img width="1200" height="1600" alt="Imagem1" src="https://github.com/user-attachments/assets/c1556bee-1133-47ca-8ef6-73ccb433c089" />
+
 
 ### Palestra sobre IA & CIBERSEGURANÇA.
 <img width="1600" height="1200" alt="WhatsApp Image 2026-11-17 at 18 42 48" src="https://github.com/user-attachments/assets/5d6b60a5-1be5-40d6-8bf3-d88c96a60589" />
