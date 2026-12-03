@@ -10,6 +10,8 @@ Além do momento do café, também tivemos registros da turma reunida em sala du
 <img width="1200" height="1600" alt="WhatsApp Image 2026-09-16 at 10 18 25" src="https://github.com/user-attachments/assets/455697ba-71b4-4ea3-b40b-f616fe4f97dd" />
 <img width="1600" height="1200" alt="WhatsApp Image 2026-09-16 at 10 18 24 (2)" src="https://github.com/user-attachments/assets/c2530037-938e-4b0f-bb63-def2713e913a" />
 <img width="1200" height="1600" alt="WhatsApp Image 2026-09-16 at 10 18 27 (1)" src="https://github.com/user-attachments/assets/3548db63-45c0-4d39-836b-7cfae49403f6" />
+<img width="1200" height="1600" alt="Imagem1" src="https://github.com/user-attachments/assets/82d04e28-0885-4eba-868f-cc35601a8009" />
+<img width="1200" height="1600" alt="Imagem2" src="https://github.com/user-attachments/assets/33a90961-4817-41cb-be0c-daedcaa666fb" />
 
 
 ### Semana da Tecnologia
@@ -17,11 +19,14 @@ Além do momento do café, também tivemos registros da turma reunida em sala du
 Semana de desenvolvimento de projetos e apresentações.
 
 <img width="900" height="1600" alt="WhatsApp Image 2026-10-09 at 10 49 52" src="https://github.com/user-attachments/assets/7defede3-85b7-4c8b-b191-09e15af3232a" />
+<img width="720" height="1280" alt="Imagem3" src="https://github.com/user-attachments/assets/ca0345df-ffec-41a9-b9d1-46be3541f815" />
+<img width="1600" height="1200" alt="Imagem4" src="https://github.com/user-attachments/assets/d0897cb0-068f-4718-bc96-a7eee7a1ad60" />
 
 ### Apresentação de mini projetos e maquetes 1 SEMESTRE.
 
 <img width="1600" height="1204" alt="WhatsApp Image 2026-11-04 at 10 38 13" src="https://github.com/user-attachments/assets/4ffbaf1e-56c9-41d8-bb48-0f7bdaba184e" />
 <img width="1204" height="1600" alt="WhatsApp Image 2026-11-04 at 10 17 17" src="https://github.com/user-attachments/assets/5fb1c881-e373-4b03-b0ad-e49eb2ecb24e" />
+<img width="1202" height="1600" alt="Imagem5" src="https://github.com/user-attachments/assets/73fbcc33-d681-4018-85f1-82139c1a854b" />
 
 ### Apresentação final do projeto PI.
 
