@@ -11,3 +11,34 @@ Além do momento do café, também tivemos registros da turma reunida em sala du
 <img width="1600" height="1200" alt="WhatsApp Image 2026-09-16 at 10 18 24 (2)" src="https://github.com/user-attachments/assets/c2530037-938e-4b0f-bb63-def2713e913a" />
 <img width="1200" height="1600" alt="WhatsApp Image 2026-09-16 at 10 18 27 (1)" src="https://github.com/user-attachments/assets/3548db63-45c0-4d39-836b-7cfae49403f6" />
 
+Semana da Tecnologia – Fatec Indaiatuba
+
+A Semana da Tecnologia da Fatec Indaiatuba reuniu alunos, professores, representantes da Prefeitura e empresas parceiras em torno do tema “Inovação, tecnologia e soluções para uma cidade inteligente”.
+Durante o evento, a Prefeitura apresentou três desafios reais aos estudantes, que desenvolveram e apresentaram soluções voltadas à melhoria da cidade, aplicando na prática os conhecimentos adquiridos em sala de aula.
+
+
+
+
+
+
+
+Apresentação de trabalho na FATEC
+Em equipe, apresentei um trabalho prático de programação: o desenvolvimento de uma maquininha de cartão, com toda a lógica implementada em código Python.
+O projeto uniu a parte de software a um protótipo físico da maquininha, permitindo demonstrar o funcionamento do sistema e aplicar, na prática, os conceitos de programação vistos em aula.
+
+
+
+
+
+
+
+
+
+Evento sobre Inteligência Artificial e Cibersegurança
+Prefeitura de Indaiatuba em parceria com a Fortinet Brasil
+Participei do evento sobre Inteligência Artificial e Cibersegurança, promovido pela Prefeitura de Indaiatuba em parceria com a Fortinet Brasil, uma das grandes referências mundiais em segurança digital.
+A programação contou com especialistas da Fortinet, que apresentaram temas muito atuais e importantes para a nossa área, como o avanço da Inteligência Artificial, a segurança em nuvem e a proteção digital. Foi uma ótima oportunidade de aprender com quem vive o mercado no dia a dia, entender como a tecnologia vem sendo aplicada para proteger dados e sistemas e ampliar a minha visão sobre as possibilidades de atuação profissional.
+
+
+
+
